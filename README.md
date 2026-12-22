@@ -64,8 +64,6 @@ A project focused on a smart classroom attendance system.
 
 More projects coming soon!
 
-More projects coming soon!
-
 ### 🎯 My Goal
 
 To continuously learn, experiment, develop useful skills and turn creative ideas into meaningful projects.
