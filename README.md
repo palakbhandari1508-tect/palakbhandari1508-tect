@@ -53,6 +53,17 @@ I enjoy learning new things, experimenting with ideas and building projects that
 
 I use this space to document my learning journey and showcase projects that I build.
 
+## 📂 Featured Projects
+
+### 📚 Smart Classroom Attendance
+
+A project focused on a smart classroom attendance system.
+
+- **Language:** Python
+- **Repository:** [View Project](https://github.com/palakbhandari1508-tect/project-)
+
+More projects coming soon!
+
 More projects coming soon!
 
 ### 🎯 My Goal
