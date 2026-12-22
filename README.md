@@ -74,4 +74,9 @@ Always open to learning, collaboration and exploring new ideas.
 
 ---
 
+## 🐍 My GitHub Contributions
+
+![Contribution Snake](https://raw.githubusercontent.com/palakbhandari1508-tect/output/output/github-contribution-grid-snake.svg)
+---
+
 ⭐ *Learning something new. Building something meaningful. Improving every day.*
