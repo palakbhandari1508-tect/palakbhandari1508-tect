@@ -37,6 +37,18 @@ I enjoy learning new things, experimenting with ideas and building projects that
 
 *Currently learning and expanding my technology stack.*
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+
+![Palak's GitHub Stats](https://github-readme-stats.vercel.app/api?username=palakbhandari1508-tect&show_icons=true&theme=default&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=palakbhandari1508-tect&layout=compact&theme=default&hide_border=true)
+
+</p>
+
 ### 🛠️ Projects
 
 I use this space to document my learning journey and showcase projects that I build.
